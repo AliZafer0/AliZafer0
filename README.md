@@ -32,6 +32,17 @@ Yazılımı yalnızca kod değil, düzen kurma ve anlam katma aracı olarak gör
 
 ---
 
+## 🧩 Açık Kaynak
+
+| Proje | Ne yapar? |
+| --- | --- |
+| [**Tezgâh**](https://github.com/AliZafer0/tezgah) | Türk sanatlarını koda döken etkileşimli web deneyleri: kilim, girih, makam, tezhip… Canvas, WebGL ve Web Audio ile, bağımlılıksız. · [canlı](https://py.execore.cloud) |
+| [**Pafta**](https://github.com/AliZafer0/pafta) | Harita üzerinde bölge çiz, alanını ölç, GeoJSON olarak sakla. Leaflet + Turf.js arayüzü, PHP REST API. |
+| [**Defter**](https://github.com/AliZafer0/defter) | Tarayıcıda çalışan, bağımlılıksız zengin metin editörü: şablonlar, kod vurgulama, bul-değiştir, otomatik kayıt ve sürüm geçmişi. |
+| [**Aktar**](https://github.com/AliZafer0/aktar) | Güvenli dosya yükleme ve içe aktarma kiti: imza doğrulaması, karantina, antivirüs ve temizleme. *(geliştiriliyor)* |
+
+---
+
 ## 📌 Öne Çıkan Projeler
 
 ### 🌍 Canlı / İncelenebilir
@@ -64,7 +75,7 @@ _Altyapı, mimari ve ürün geliştirme odaklı._
 Modüler proje evreni yaklaşımı  
 _Birbirine bağlanan sistemler, tek mimari dil._
 
-**ExeGeo**  
+**Pafta** (eski adıyla ExeGeo)  
 Leaflet & Turf.js tabanlı bölge / zon haritalama altyapısı  
 _Coğrafya, veriyle anlam kazanır._
 
@@ -81,10 +92,16 @@ _Güvenlik, çok-dillilik ve ölçeklenebilir mimari._
 ## 📊 GitHub İstatistikleri
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=AliZafer0&show_icons=true&theme=transparent&rank_icon=github" />
-  <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=AliZafer0&theme=transparent" />
+  <img height="160" src="https://streak-stats.demolab.com/?user=AliZafer0&theme=transparent&hide_border=true" />
 </p>
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliZafer0&layout=compact&theme=transparent" />
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AliZafer0/AliZafer0/output/github-snake-dark.svg">
+    <img alt="Katkı grafiğinde gezinen yılan" src="https://raw.githubusercontent.com/AliZafer0/AliZafer0/output/github-snake.svg">
+  </picture>
 </p>
 
 ---
