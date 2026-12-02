@@ -55,17 +55,9 @@ PHP tabanlı MVC ile temiz mimari kurar, modern JavaScript ile sezgisel arayüzl
   </tr>
 </table>
 
-### Özel sistemler
+### Kurumsal çalışmalar
 
-Kurum içinde çalışan, kaynağı kapalı sistemler. Ayrıntılı vaka anlatımları sitede.
-
-<table>
-  <tr><td><a href="https://ali.execore.cloud/projeler/hanauth"><b>HanAuth</b></a></td><td>Bütün uygulamalar için tek giriş: OpenID Connect tabanlı merkezi kimlik ve yetkilendirme sunucusu</td><td><sub>PHP · PostgreSQL · Redis · OAuth 2.0 / OIDC</sub></td></tr>
-  <tr><td><a href="https://ali.execore.cloud/projeler/hanwatch"><b>HanWatch</b></a></td><td>Projeleri ve sunucuyu dakikada bir izler, sorunları anında Telegram’a taşır</td><td><sub>Python · PHP · PostgreSQL · systemd</sub></td></tr>
-  <tr><td><a href="https://ali.execore.cloud/projeler/hancrm"><b>HanCRM</b></a></td><td>Müşteriden finansa, bir şirketin günlük işini tek çatı altında toplayan CRM</td><td><sub>PHP 8 (kendi MVC çekirdeği) · PostgreSQL · WebSocket</sub></td></tr>
-  <tr><td><a href="https://ali.execore.cloud/projeler/varhancore"><b>VarhanCore</b></a></td><td>Arıza ve güvenlik bildirimi, numarayla takip ve ekip için yönetim paneli</td><td><sub>PHP 8.2 · MySQL · HanAuth</sub></td></tr>
-  <tr><td><a href="https://ali.execore.cloud/projeler/brandkit"><b>BrandKit</b></a></td><td>Markaların logo, renk ve yazı tipi bilgisini tek kaynakta tutan iç araç</td><td><sub>PHP 8.2 · PostgreSQL · HanAuth</sub></td></tr>
-</table>
+Varhan Development bünyesinde ortak kimlik doğrulama ve API servisleri, finans ve operasyon uygulamaları, masaüstü kurumsal uygulamalar, merkezi dosya erişimi ve sistem izleme üzerinde çalışıyorum. Bu sistemler şirkete aittir; ayrıntılarını paylaşmıyorum.
 
 ### Seçili işler
 
@@ -121,6 +113,7 @@ Her cumartesi kısa bir not, her ayın 6’sında uzun bir yazı: HTTP ve API ta
   <sub><i>Her satır bir niyet, her proje bir izdir.</i></sub>
   <br><br>
   <a href="mailto:contact@alizafer.tr">contact@alizafer.tr</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/alizafer0/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://x.com/alizaferx">X</a> &nbsp;·&nbsp;
   <a href="https://instagram.com/alizaferx">Instagram</a>
   <br>
