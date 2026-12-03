@@ -4,10 +4,10 @@
 </picture>
 
 <p align="center">
-  <a href="https://ali.execore.cloud"><b>ali.execore.cloud</b></a> &nbsp;·&nbsp;
-  <a href="https://ali.execore.cloud/projeler">Projeler</a> &nbsp;·&nbsp;
-  <a href="https://ali.execore.cloud/yazilar">Yazılar</a> &nbsp;·&nbsp;
-  <a href="https://ali.execore.cloud/iletisim">İletişim</a>
+  <a href="https://alizafer.tr"><b>alizafer.tr</b></a> &nbsp;·&nbsp;
+  <a href="https://alizafer.tr/projeler">Projeler</a> &nbsp;·&nbsp;
+  <a href="https://alizafer.tr/yazilar">Yazılar</a> &nbsp;·&nbsp;
+  <a href="https://alizafer.tr/iletisim">İletişim</a>
 </p>
 
 PHP tabanlı MVC ile temiz mimari kurar, modern JavaScript ile sezgisel arayüzler geliştiririm. Erişilebilirliği “ek” değil çekirdek kabul eder; web performansını ve sürdürülebilirliği birlikte düşünürüm. Antalya’dayım, yeni işlere açığım.
@@ -98,14 +98,14 @@ Varhan Development bünyesinde ortak kimlik doğrulama ve API servisleri, finans
 Her cumartesi kısa bir not, her ayın 6’sında uzun bir yazı: HTTP ve API tasarımı, web performansı, erişilebilirlik, tasarım sistemleri.
 
 <!-- YAZILAR:BASLA -->
-- [PUT mu, PATCH mı? Güncellemenin anlamı](https://ali.execore.cloud/yazilar/put-mu-patch-mi-guncellemenin-anlami) <sub>· 28 Kasım 2026</sub>
-- [Yalnız JSON kabul et: Content-Type ve 415](https://ali.execore.cloud/yazilar/yalniz-json-kabul-et-content-type-ve-415) <sub>· 21 Kasım 2026</sub>
-- [Idempotency-Key ile tekrarlanan POST’u karşılamak](https://ali.execore.cloud/yazilar/idempotency-key-ile-tekrarlanan-postu-karsilamak) <sub>· 14 Kasım 2026</sub>
-- [400 mü, 422 mi? Hata kodunu doğru seçmek](https://ali.execore.cloud/yazilar/400-mu-422-mi-hata-kodunu-dogru-secmek) <sub>· 7 Kasım 2026</sub>
-- [API Sözleşmesi: versiyonlama, hata şeması ve idempotent işlemler](https://ali.execore.cloud/yazilar/api-sozlesmesi-versiyonlama-hata-semasi-idempotent) <sub>· 6 Kasım 2026 · uzun yazı</sub>
+- [PUT mu, PATCH mı? Güncellemenin anlamı](https://alizafer.tr/yazilar/put-mu-patch-mi-guncellemenin-anlami) <sub>· 28 Kasım 2026</sub>
+- [Yalnız JSON kabul et: Content-Type ve 415](https://alizafer.tr/yazilar/yalniz-json-kabul-et-content-type-ve-415) <sub>· 21 Kasım 2026</sub>
+- [Idempotency-Key ile tekrarlanan POST’u karşılamak](https://alizafer.tr/yazilar/idempotency-key-ile-tekrarlanan-postu-karsilamak) <sub>· 14 Kasım 2026</sub>
+- [400 mü, 422 mi? Hata kodunu doğru seçmek](https://alizafer.tr/yazilar/400-mu-422-mi-hata-kodunu-dogru-secmek) <sub>· 7 Kasım 2026</sub>
+- [API Sözleşmesi: versiyonlama, hata şeması ve idempotent işlemler](https://alizafer.tr/yazilar/api-sozlesmesi-versiyonlama-hata-semasi-idempotent) <sub>· 6 Kasım 2026 · uzun yazı</sub>
 <!-- YAZILAR:BITIS -->
 
-[Tüm yazılar →](https://ali.execore.cloud/yazilar)
+[Tüm yazılar →](https://alizafer.tr/yazilar)
 
 <br>
 
